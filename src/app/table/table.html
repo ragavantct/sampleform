@@ -1,0 +1,24 @@
+<div class="searchdev">
+  Search: <input type="text" placeholder="Search by email" [(ngModel)]="searchEmail" name="searchEmail">
+  <p>search of {{searchEmail}}</p>
+</div>
+<div class="tablecls">
+  <table mat-table border="1" width="80%">
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Phone</th>
+      <th>Age</th>
+    </tr>
+
+    <tr *ngFor="let user of filteredUsers();">
+
+      <td>{{user.name}}</td>
+      <td>{{user.email}}</td>
+      <td>{{user.phone}}</td>
+      <td>{{user.age}}</td>
+
+    </tr>
+
+  </table>
+</div>

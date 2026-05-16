@@ -1,0 +1,21 @@
+<div class="contaniner">
+  <form class="cont" (ngSubmit)="addUser()">
+
+    <div class="inputboxs">
+      <h1>Sample Form</h1>
+      Name: <input type="text" name="name" [(ngModel)]="name" placeholder="Enter Your Name" class="inputbox" required>
+      <br><br>
+
+      Email: <input type="email" name="email" [(ngModel)]="email" placeholder="Enter Your Email" class="inputbox">
+      <br><br>
+
+      Phone: <input type="number" name="phone" [(ngModel)]="phone" placeholder="Enter Your phone" class="inputbox">
+      <br><br>
+
+      Age: <input type="number" name="age" [(ngModel)]="age" placeholder="Enter Your Age" class="inputbox"> <br><br>
+      <button type="submit" class="submitbtn"> Submit </button>
+      <button type="button" class="submitbtn" (click)="clearForm()">Clear</button>
+    </div>
+
+  </form>
+</div>
